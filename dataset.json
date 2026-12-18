@@ -1,0 +1,31 @@
+{
+  "dataset_name": "PDF Question Answering Evaluation Questions",
+  "purpose": "Sample questions for testing the application with a relevant uploaded PDF.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is the main objective of this document?",
+      "expected_behavior": "Answer from the PDF context and mention page numbers where possible."
+    },
+    {
+      "id": 2,
+      "question": "List the key requirements mentioned in the document.",
+      "expected_behavior": "Summarize only requirements supported by the PDF."
+    },
+    {
+      "id": 3,
+      "question": "Which tools or technologies are discussed?",
+      "expected_behavior": "Identify tools and technologies from the PDF."
+    },
+    {
+      "id": 4,
+      "question": "Summarize the important points in simple language.",
+      "expected_behavior": "Generate a concise grounded summary."
+    },
+    {
+      "id": 5,
+      "question": "What does the document say about the final submission?",
+      "expected_behavior": "Answer from the relevant PDF passage or state that it is not found."
+    }
+  ]
+}
